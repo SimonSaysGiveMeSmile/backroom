@@ -3,14 +3,72 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>The Backrooms</title>
+    <title>The Backrooms Online — free 3D game in your browser</title>
+    <meta name="description" content="Explore the Backrooms in a free, open-source 3D browser game: wander five levels of mono-yellow halls, sneak past entities and explore with others online." />
+    <link rel="canonical" href="https://www.backrooms.online/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="theme-color" content="#000000" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="The Backrooms Online" />
+    <meta property="og:title" content="The Backrooms Online — free 3D game in your browser" />
+    <meta property="og:description" content="Explore the Backrooms in a free, open-source 3D browser game: wander five levels of mono-yellow halls, sneak past entities and explore with others online." />
+    <meta property="og:url" content="https://www.backrooms.online/" />
+    <meta property="og:image" content="https://www.backrooms.online/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="The Backrooms Online start screen" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="The Backrooms Online — free 3D game in your browser" />
+    <meta name="twitter:description" content="Explore the Backrooms in a free, open-source 3D browser game: wander five levels of mono-yellow halls, sneak past entities and explore with others online." />
+    <meta name="twitter:image" content="https://www.backrooms.online/og.png" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "name": "The Backrooms Online",
+            "url": "https://www.backrooms.online/",
+            "description": "A free, open-source 3D Backrooms exploration game that runs in your browser."
+          },
+          {
+            "@type": "VideoGame",
+            "name": "The Backrooms Online",
+            "url": "https://www.backrooms.online/",
+            "description": "Explore the Backrooms in a free, open-source 3D browser game: wander five levels of mono-yellow halls, sneak past entities and explore with others online.",
+            "image": "https://www.backrooms.online/og.png",
+            "genre": ["Exploration", "Survival"],
+            "gamePlatform": "Web browser",
+            "playMode": ["SinglePlayer", "MultiPlayer"],
+            "applicationCategory": "Game",
+            "operatingSystem": "Any",
+            "isAccessibleForFree": true,
+            "license": "https://opensource.org/licenses/MIT",
+            "codeRepository": "https://github.com/SimonSaysGiveMeSmile/backroom",
+            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+            "author": { "@type": "Person", "name": "Simon Tian", "url": "https://www.hisimon.pro" }
+          }
+        ]
+      }
+    </script>
     <style>
       * { margin: 0; padding: 0; box-sizing: border-box; }
       html, body, #root { width: 100%; height: 100%; overflow: hidden; background: #000; }
+      .seo-intro { color: #c8b560; font-family: 'Courier New', monospace; padding: 2rem; max-width: 640px; margin: 0 auto; line-height: 1.6; }
+      .seo-intro h1 { font-size: 2rem; margin-bottom: 1rem; }
+      .seo-intro a { color: #c8b560; }
     </style>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <div class="seo-intro">
+        <h1>The Backrooms Online</h1>
+        <p>A free, open-source 3D Backrooms exploration game that runs in your browser. Wander five levels, sneak past entities and explore with other wanderers online. No download needed.</p>
+        <p><a href="https://github.com/SimonSaysGiveMeSmile/backroom">Source on GitHub</a> · Created by <a href="https://www.hisimon.pro">Simon Tian</a></p>
+      </div>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
