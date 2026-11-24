@@ -1,0 +1,14 @@
+# The Backrooms Online
+
+> The Backrooms Online is a free, open-source 3D Backrooms exploration game that runs in your web browser with no download. It is a community tribute to the Backrooms creative writing project, for anyone who wants to wander the liminal halls alone or with others.
+
+Features: five levels (Level 0 Threshold, Level 1 Habitable Zone, Level 2 Utility Halls, Level 3 Electrical Station, Level 4 Abandoned Office), each a 2 km x 2 km procedurally generated map with dynamic chunk loading; 11 entity types with stealth-based AI (Smilers, Hounds, Crawlers, Partygoers and more); 55 collectible items drawn from the Backrooms wiki; survival mechanics (health, water, food); a stealth system where crouching reduces detection radius; Easy / Normal / Hard difficulty; and real-time multiplayer over WebSocket. Controls: WASD to move, mouse to look, Shift to sprint, C to crouch, Esc for settings and level select. Built with React, TypeScript, React Three Fiber and Three.js.
+
+## Pages
+- [Home / Play](https://www.backrooms.online/): start screen and the game itself
+
+## About
+- [Made by Simon Tian](https://www.hisimon.pro): engineer and founder who builds AI products, apps and games
+- [More apps by Simon Tian](https://www.hisimon.pro/projects)
+- [More browser games by Simon Tian](https://www.onlygame.site/)
+- [Source code](https://github.com/SimonSaysGiveMeSmile/backroom)
