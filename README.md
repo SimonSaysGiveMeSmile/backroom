@@ -1,8 +1,10 @@
 # The Backrooms Online
 
-A free, open-source 3D Backrooms exploration game that runs in your browser. No download needed.
+The Backrooms Online is a free, open-source 3D first-person Backrooms exploration and survival horror game that runs in your web browser, for anyone who wants to explore the liminal halls alone or with other players. No download needed.
 
-**Play now:** [backrooms.online](https://backrooms.online)
+![The Backrooms Online start screen: "The Backrooms" title in glowing mono-yellow text, an Enter the Backrooms button and the keyboard controls](docs/screenshot.png)
+
+Live demo: https://www.backrooms.online (also at https://backroom-five.vercel.app)
 
 This is a community tribute to the Backrooms creative writing project. All code is MIT licensed.
 
@@ -29,6 +31,8 @@ This is a community tribute to the Backrooms creative writing project. All code 
 | ESC | Settings / Level Select |
 
 ## Tech Stack
+
+The game is a browser WebGL app built with React Three Fiber. Each level is a procedurally generated map loaded in chunks around the player; entities run a stealth-based AI state machine; an optional Node.js WebSocket server syncs player positions for multiplayer.
 
 - **Frontend:** React, TypeScript, React Three Fiber, Three.js
 - **Server:** Node.js, Express, WebSocket (ws)

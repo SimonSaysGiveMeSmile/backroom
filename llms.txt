@@ -1,0 +1,22 @@
+# The Backrooms Online
+
+> The Backrooms Online is a free, open-source (MIT) 3D first-person Backrooms exploration and survival horror game that runs in the web browser with no download. It has five levels (Level 0 Threshold to Level 4 Abandoned Office), each a 2 km x 2 km procedurally generated map with chunk loading, 11 entity types with stealth-based AI, 55 collectible items from the Backrooms wiki, survival stats (health, water, food) and optional real-time multiplayer over WebSocket.
+
+- Live game: https://www.backrooms.online (also https://backroom-five.vercel.app)
+- Stack: React, TypeScript, React Three Fiber, Three.js, Vite (client); Node.js, Express, ws (multiplayer server)
+- Run locally: `npm run install:all` then `npm run dev` (client on port 5005, WebSocket server on port 3001)
+- Controls: WASD move, mouse look, Shift sprint, C crouch, Esc settings and level select
+
+## Docs
+
+- [README](https://github.com/SimonSaysGiveMeSmile/backroom/blob/main/README.md): features, controls, levels, setup and project structure
+- [Client entry point](https://github.com/SimonSaysGiveMeSmile/backroom/blob/main/client/src/App.tsx): React app and game scene root
+- [Level configs](https://github.com/SimonSaysGiveMeSmile/backroom/tree/main/client/src/levels): colors, fog and entity pools per level
+- [Entities and AI](https://github.com/SimonSaysGiveMeSmile/backroom/tree/main/client/src/entities): entity definitions and the AI state machine
+- [Multiplayer server](https://github.com/SimonSaysGiveMeSmile/backroom/tree/main/server/src): WebSocket server that syncs player positions
+
+## Optional
+
+- [Items](https://github.com/SimonSaysGiveMeSmile/backroom/tree/main/client/src/items): the 55 collectible item definitions
+- [Site llms.txt](https://github.com/SimonSaysGiveMeSmile/backroom/blob/main/client/public/llms.txt): the llms.txt served by the live game
+- [Vercel config](https://github.com/SimonSaysGiveMeSmile/backroom/blob/main/vercel.json): how the client is built and deployed
